@@ -1,3 +1,4 @@
+16/2
 (Hur mår du?)
 Vad har du gjort sen sist?
 Vad var svårt?
@@ -23,3 +24,19 @@ Allmänna hinder: Svårt att hålla motivationen.
 -> Synd att Harry Potter inte hade katter. 
 -> Skriv om du fastnar och så hjälps vi åt! 
 
+------------------------------------------------------------------------------------------------------------------------------------------
+24/2
+(Hur mår du?) 
+Vad har du gjort sen sist? 
+Vad var svårt? 
+Har du några hinder i fortsättningen?
+
+Oliver: Har gjort att man kan lista, söka och läsa om spells. Hålla sig motiverad
+
+Vera: Hållt på med spells - stylat, fixat små saker och gjort en detaljerad sida för spells. Inga hinder
+
+Mario: Gjort sida för potions.
+
+Pontus: sagt till att karäkterena syns på sidan, undersökte om sökmotor. Programmerings logik var lite svår att förstå i visa bitar. 
+
+Allmänna hinder: Inga
